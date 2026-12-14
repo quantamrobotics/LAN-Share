@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fast local file sharing across devices on the same network.">
+    <link rel="icon" href="/Media/Qubotics.png">
+    <title>LAN File Share</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body class="page-home">
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <div class="eyebrow">Local Network Transfer</div>
+                <h1>Share files across your LAN with a faster, cleaner experience.</h1>
+                <p class="hero-text">
+                    Drop a file, send it instantly, and let every device on your network grab it from one polished hub.
+                </p>
+                <div class="hero-actions">
+                    <a href="/shared" class="btn btn-primary">Browse Shared Files</a>
+                    <button class="btn btn-secondary" id="selectFileButton" type="button">Choose a File</button>
+                </div>
+            </div>
+
+            <aside class="hero-panel">
+                <div class="panel-glow"></div>
+                <div class="panel-card">
+                    <div class="panel-label">Share Dashboard</div>
+                    <div class="stat-grid">
+                        <div class="stat-card">
+                            <span class="stat-value" id="sharedCount">0</span>
+                            <span class="stat-label">Files Shared</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-value" id="shareAddress">...</span>
+                            <span class="stat-label">Current Address</span>
+                        </div>
+                    </div>
+                    <div class="panel-note">
+                        Keep this page open on the host device, then open the same address on other devices connected to your Wi-Fi or LAN.
+                    </div>
+                </div>
+            </aside>
+        </header>
+
+        <main class="main-grid">
+            <section class="card uploader-card">
+                <div class="section-heading">
+                    <div>
+                        <div class="section-kicker">Send</div>
+                        <h2>Drop a file to upload</h2>
+                    </div>
+                    <span class="chip" id="uploadState">Ready</span>
+                </div>
+
+                <div class="drop-zone" id="dropZone" tabindex="0" role="button" aria-label="Upload a file">
+                    <div class="drop-zone-inner">
+                        <div class="drop-icon">+</div>
+                        <div class="drop-title">Drag and drop any file here</div>
+                        <div class="drop-subtitle">or click to choose from this device</div>
+                    </div>
+                </div>
+
+                <input type="file" id="fileInput" hidden>
+
+                <div class="progress-block" aria-live="polite">
+                    <div class="progress-meta">
+                        <span id="status">Waiting for a file...</span>
+                        <span id="progressValue">0%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="bar" id="progressBar"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card info-card">
+                <div class="section-heading">
+                    <div>
+                        <div class="section-kicker">How It Works</div>
+                        <h2>Built for quick handoffs</h2>
+                    </div>
+                </div>
+
+                <div class="feature-list">
+                    <article class="feature-item">
+                        <div class="feature-index">01</div>
+                        <div>
+                            <h3>Upload once</h3>
+                            <p>The host device stores the file in a shared folder and makes it available immediately.</p>
+                        </div>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-index">02</div>
+                        <div>
+                            <h3>Open from any device</h3>
+                            <p>Phones, laptops, and tablets on the same network can access the shared files page.</p>
+                        </div>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-index">03</div>
+                        <div>
+                            <h3>Copy direct links</h3>
+                            <p>Each file gets a direct download URL so sharing across the room feels effortless.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/main.js"></script>
+</body>
+</html>

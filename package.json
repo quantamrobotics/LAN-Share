@@ -1,0 +1,22 @@
+{
+  "name": "lan-share",
+  "version": "1.0.0",
+  "description": "Simple LAN file sharing hub for local networks",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --check server.js && node --check main.js && node --check shared.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "lan",
+    "file-share",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.0.2"
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse and download files shared on this local network.">
+    <link rel="icon" href="/Media/Qubotics.png">
+    <title>Shared Files</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body class="page-library">
+    <div class="page-shell">
+        <header class="library-header card">
+            <div>
+                <div class="eyebrow">Shared Library</div>
+                <h1>Files available on this network</h1>
+                <p class="hero-text">Open, download, or copy a direct link for any file currently hosted by this device.</p>
+            </div>
+            <div class="hero-actions">
+                <a href="/" class="btn btn-secondary">Back Home</a>
+                <button class="btn btn-primary" id="refreshFiles" type="button">Refresh Files</button>
+            </div>
+        </header>
+
+        <main class="card library-card">
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">Available Now</div>
+                    <h2 id="libraryTitle">0 files</h2>
+                </div>
+                <span class="chip" id="libraryHost">...</span>
+            </div>
+
+            <div class="library-empty" id="emptyState" hidden>
+                <div class="empty-icon">[]</div>
+                <h3>No files yet</h3>
+                <p>Uploads from the host device will appear here as soon as they finish.</p>
+            </div>
+
+            <div class="file-list" id="fileList"></div>
+        </main>
+    </div>
+
+    <script src="/shared.js"></script>
+</body>
+</html>
